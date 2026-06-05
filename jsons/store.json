@@ -78,5 +78,21 @@
     "product_id_regex": ".*",
     "excluded_product_ids": [],
     "icon_url": "https://github.com/61160306/storeupdate/releases/download/app%2FXuper%2F50103/magistv.jpeg"
+  },
+  {
+    "package_name": "com.google.android.youtube.tv",
+    "app_name": "YouTube",
+    "version_code": 530304320,
+    "version_name": "5.30.304",
+    "download_url": "https://github.com/61160306/storeupdate/releases/download/app/YouTube/530304320/youtube.tv_5.30.apk",
+    "sha256_checksum": "6ebb9415ac6dbfbe5733e65beee6b68462dee28fe46ed2ca3b6369facfad8eef",
+    "is_force_update": false,
+    "is_downgrade_allowed": false,
+    "release_notes": "Automated release for YouTube",
+    "publish_date": "2026-06-05T09:57:31Z",
+    "product_ids": [],
+    "product_id_regex": ".*",
+    "excluded_product_ids": [],
+    "icon_url": ""
   }
 ]
