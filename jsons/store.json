@@ -89,10 +89,10 @@
     "is_force_update": false,
     "is_downgrade_allowed": false,
     "release_notes": "Automated release for YouTube",
-    "publish_date": "2026-06-05T09:57:31Z",
+    "publish_date": "2026-06-05T10:09:12Z",
     "product_ids": [],
     "product_id_regex": ".*",
     "excluded_product_ids": [],
-    "icon_url": ""
+    "icon_url": "https://github.com/61160306/storeupdate/releases/download/app/YouTube/530304320/icon.png"
   }
 ]
