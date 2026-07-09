@@ -10,8 +10,10 @@
     "is_downgrade_allowed": false,
     "release_notes": "Automated release for tvmanager 2.3.8",
     "publish_date": "2026-06-17T12:30:00Z",
-    "product_ids": [],
-    "product_id_regex": ".*",
+    "product_ids": [
+      "z1m_1281t"
+    ],
+    "product_id_regex": "xxxxxxx",
     "excluded_product_ids": [
       "z2",
       "tr1",
@@ -24,10 +26,10 @@
   {
     "package_name": "com.ff.myairtv4",
     "app_name": "MyAirTV4",
-    "version_code": 4025,
-    "version_name": "4.0.0-alpha25",
-    "download_url": "https://github.com/61160306/storeupdate/releases/download/app/Myairtv4/4025/Myairtv4_4025.apk",
-    "sha256_checksum": "7519ca973e7af8701853f13ac39d2bcc6435cde4e061d2de0792eb7183d7b44f",
+    "version_code": 4028,
+    "version_name": "4.0.0-beta03",
+    "download_url": "https://github.com/61160306/storeupdate/releases/download/app%2FMyairtv4%2F4025/myairtv4_4028.apk",
+    "sha256_checksum": "237b71196f3e561266b51f9a8b936afdaa912a0cba78b08183a6c5c143a32dc3",
     "is_force_update": false,
     "is_downgrade_allowed": false,
     "release_notes": "Automated release for MyAirTV4",
@@ -105,14 +107,14 @@
   {
     "package_name": "com.netflix.mediaclient",
     "app_name": "Netflix",
-    "version_code": 63109,
-    "version_name": "9.22.1 build 3 63109",
-    "download_url": "https://github.com/jinyaodl/iwantacake/releases/download/app/Netflix/63109/netflix-9-22-1-build-3-63109.apk",
-    "sha256_checksum": "8f4415b5e03449d540aea84773190ded95e3afd39eb23a642bef17f40b6d59eb",
+    "version_code": 64377,
+    "version_name": "9.72.0 build 3 64377",
+    "download_url": "https://github.com/61160306/storeupdate/releases/download/app/Netflix/64377/Netflix_64377.apk",
+    "sha256_checksum": "b49286092c9e269ba90943d8e054ca272ade0378058a18e6a48b3f87bd7d9994",
     "is_force_update": false,
     "is_downgrade_allowed": false,
     "release_notes": "Automated release for Netflix",
-    "publish_date": "2026-03-17T05:40:37Z",
+    "publish_date": "2026-07-09T11:48:00Z",
     "product_ids": [],
     "product_id_regex": ".*",
     "excluded_product_ids": []
