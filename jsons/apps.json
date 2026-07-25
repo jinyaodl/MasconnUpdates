@@ -2,14 +2,14 @@
   {
     "package_name": "com.ff.smartupdate",
     "app_name": "TvManager",
-    "version_code": 238,
-    "version_name": "2.3.8",
-    "download_url": "https://github.com/61160306/storeupdate/releases/download/app/tvmanager/2.3.8/tvmanager_2.3.8.apk",
-    "sha256_checksum": "8d86ecbf6962c7b22e8937b1b28174a22e7cde7d63d862c00adf0085330c8f86",
+    "version_code": 243,
+    "version_name": "2.4.3",
+    "download_url": "https://github.com/61160306/storeupdate/releases/download/app/tvmanager/2.4.3/tvmanager_2.4.3.apk",
+    "sha256_checksum": "358ebe4e4999d342f823c5e7ff228718382846f3bae151f7d8dcda44e54628f0",
     "is_force_update": false,
     "is_downgrade_allowed": false,
-    "release_notes": "Automated release for tvmanager 2.3.8",
-    "publish_date": "2026-06-17T12:30:00Z",
+    "release_notes": "Automated release for tvmanager 2.4.3",
+    "publish_date": "2026-07-25T10:35:47Z",
     "product_ids": [
       "z1m_1281t"
     ],
@@ -26,9 +26,9 @@
   {
     "package_name": "com.ff.myairtv4",
     "app_name": "MyAirTV4",
-    "version_code": 4028,
-    "version_name": "4.0.0-beta03",
-    "download_url": "https://github.com/61160306/storeupdate/releases/download/app%2FMyairtv4%2F4025/myairtv4_4028.apk",
+    "version_code": 4029,
+    "version_name": "4.0.0-beta04",
+    "download_url": "https://github.com/61160306/storeupdate/releases/download/app%2FMyairtv4%2F4025/myairtv_4029.apk",
     "sha256_checksum": "237b71196f3e561266b51f9a8b936afdaa912a0cba78b08183a6c5c143a32dc3",
     "is_force_update": false,
     "is_downgrade_allowed": false,
